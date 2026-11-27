@@ -374,3 +374,8 @@ missing-files yukari_gap
 missing-files yukari_gap_native
 missing-files yungsextras
 missing-files zoom
+# 2026-11-27: these three have working files in releases; moved by the owner to start
+# the live registry empty and add his own mods.
+missing-files classic_music
+missing-files lambdynamiclights_horizon
+missing-files no_copper
