@@ -136,6 +136,7 @@ why.
 | `.github/workflows/checker.yml` | When the pin changes: builds the checker once, attested, as release `checker@<rev>` |
 | `archive/native-v1/mods/` | Frozen original native-project histories, including earlier `.hmod` releases, and their dependent modpack; never installed or validated as current packages |
 | `archive/api-0.1/mods/` | Frozen shader API 0.1 packs and content mods with pre-SDK manifests, whole projects with no version the current tool reads; same rules as native-v1 |
+| `archive/missing-files/mods/` | Live entries trimmed 2026-11-27: their package files existed only as release assets of the deleted upstream registry and are not recoverable; entries preserved byte-for-byte until the files return, then the move is reverted |
 | `native/<name>/` | Frozen pre-SDK official-mod source history; not migrated mods or current build automation |
 | `scripts/catalogue.py` | Byte-preserving archival review and the explicitly incompatible historical catalogue page |
 | `scripts/` | What the workflows share |
