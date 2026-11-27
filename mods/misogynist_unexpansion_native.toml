@@ -1,0 +1,193 @@
+id = "misogynist_unexpansion_native"
+kind = "native-mod"
+name = "Minecraft Misogynist Unexpansion"
+summary = "The game taken back: the newer mobs out, the original farm animals and their old babies, and recipes for what the removed mobs gave."
+description = """
+**This mod has two parts, and you need both.** Install this one, the native part, and [Minecraft Misogynist Unexpansion (assets)](https://playhorizon.dev/mods/misogynist_unexpansion), then press Build.
+
+- **Mobs taken out:** dolphins, foxes, sniffers, copper golems, allays, turtles, bees, parrots, husks, strays, polar bears, pandas, camels, llamas, phantoms, frogs, glow squids, striders, camel husks, armadillos, axolotls, happy ghasts, sulfur cubes, nautiluses, trader llamas, zombie nautiluses, bogged, parched, breezes, creakings, tadpoles and goats. Each can be kept again in `removed_mobs.cfg`; nothing else can be removed.
+- **No new looks for old mobs:** cows, pigs and chickens only in their original look, wolves only as the original wolf, and every baby the redesign changed (villagers, zombies, piglins, farm animals, wolves, cats, horses and more) drawn the old way.
+- **No sculk in new terrain:** sculk patches and loose sculk veins no longer generate; sculk is crafted from dirt and a bottle o' enchanting, with recipes for sculk veins, sensors, catalysts and shriekers, and a bottle o' enchanting from any mob head.
+- **No leaf litter, wildflowers or pink petals generate** in new terrain (those already in a world stay); they are crafted instead (leaves; a dandelion and an oxeye daisy; a pink tulip and cherry leaves) or smelted. **Kelp** only in warm, lukewarm and frozen oceans, and crafted from seagrass and bone meal.
+- **Powder snow holds you up, slows you, and freezes you after 15 seconds.**
+- **Kelp only in warm, lukewarm and frozen oceans** (new terrain).
+- **Old animal sounds and plain wolves:** classic sounds only, every wolf the original colour.
+- **Enchanting costs half the level asked:** a level 30 enchantment takes 15 levels.
+- **Netherite in an anvil:** a diamond item and a netherite ingot, no smithing template.
+- **Deepslate digs faster:** only 15% slower than stone, not twice as slow (its ores and cobbled and polished kinds alike).
+- **Walk on powder snow** as if you wore leather boots, and **right-click a grown crop** to harvest and replant it.
+- **Key Binds search by key:** the Key Binds search finds a binding by the key it is on.
+- **The old water:** beta's water textures (with the assets), beta's one blue everywhere (warm and lukewarm oceans a little lighter) and the old dark, thick water fog; each switched in `old_water.cfg`.
+- **No Dried Ghast, no Pigstep:** the Dried Ghast has no recipe and drops nothing; a Pigstep disc in any loot is one of C418's original discs instead.
+- **Fishing as it was:** treasure anywhere again, not only in open water, and tropical fish 7 times in 100.
+- **Recipes for what they gave:** honey (slime, sugar, a bottle), honeycomb (smelted honey), glow ink (ink and glowstone), froglights (a light block ringed with slime), fish eggs (nine tropical fish), fish scales (from tropical fish; turtle scutes and eggs are named fish scales and fish eggs) and a Potion of Dolphin's Grace (crafted).
+
+Native source mod: it runs with your account's permissions, and is pinned to one Horizon revision. No Minecraft code or assets are included."""
+authors = ["mxpbxb"]
+owners = ["mxpbxb"]
+owner_ids = [73505523]
+license = "MIT"
+source = "https://github.com/mxpbxb/minecraft-misogynist-unexpansion"
+icon = "icons/misogynist_unexpansion_native.png"
+categories = ["game-mechanics", "mobs"]
+tags = ["vanilla", "mobs", "classic"]
+
+[[versions]]
+version = "0.19.1"
+published = "2026-11-25"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.19.1.hmod"
+sha256 = "0deb39bf112836a69f7eac121f2070d901570a71ce1021e9d82e06e50c74f0eb"
+changelog = "Server performance: the old babies' looks no longer clone every mob's saved data a few times a second. Grown mobs are skipped by their baby flag, a baby's look is read again every few seconds, nothing is scanned in a dimension with no players, and the check that keeps cows, pigs, chickens and wolves in their original look reads each one far less often. Needs the assets 0.2.2."
+
+[[versions]]
+version = "0.19.0"
+published = "2026-11-25"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.19.0.hmod"
+sha256 = "0b1fa16523e345e975085af7fc1ea6c105dd7367d73eae2dc9b55f20bd3d64cc"
+changelog = "Old or new water, on each client: old_water.cfg has water = old or new (new is the game's own water, none of the old textures, colour or fog), and textures, colour and fog can each be turned off. The old textures are a resource pack in the assets that this mod turns on as the game starts, so switching them takes a restart. Needs the assets 0.2.2."
+
+[[versions]]
+version = "0.18.1"
+published = "2026-11-24"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.18.1.hmod"
+sha256 = "bda182e489d85480c1569a53a1d34ba4c717515f6c40c1aecbafd8be467a96fd"
+changelog = "The old water is beta's one blue everywhere and never milky (the native mod tints it blue, as the assets 0.2.1's textures are grey). Warm and lukewarm oceans lean a little towards their own lighter blue. Needs the assets 0.2.1."
+
+[[versions]]
+version = "0.18.0"
+published = "2026-11-24"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.18.0.hmod"
+sha256 = "2844fc5cda6c1738b6d040e8a10d161b222f196ad03a1e08d2c5be1f808dd70d"
+changelog = "The old water (beta's textures from the assets 0.2.0, one water colour everywhere and the old dark, thick water fog, switched in old_water.cfg). Fish scales and fish eggs are named so everywhere, the hotbar included. No Dried Ghast: no recipe, and a broken one drops nothing (nether fossils still place one). No Pigstep: in any chest or loot it is one of C418's twelve original discs instead, at random. Needs the assets 0.2.0."
+
+[[versions]]
+version = "0.16.0"
+published = "2026-11-20"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.16.0.hnmod"
+sha256 = "5e3c4f634160f47f5a0307f25ea944bc0b9b99baba9340e39bd96e334db1f583"
+changelog = "Sneak and right-click a villager to pick it up: it becomes an item (Villager, or Baby Villager, with its profession and level) that keeps its trades, experience, job and gossip. Use it on a block to set it down again. The idea is Easy Villagers' (Max Henkel), written anew."
+
+[[versions]]
+version = "0.15.0"
+published = "2026-11-17"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.15.0.hnmod"
+sha256 = "2e3c053f92da21d63cc56df5b6276ffced6d4648957eccb9127f8d1dbe3f69f6"
+changelog = "Piercing and Multishot can be on one crossbow together, from the enchanting table, an anvil or /enchant."
+
+[[versions]]
+version = "0.14.0"
+published = "2026-11-17"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.14.0.hnmod"
+sha256 = "68eb61e0fa917e733ffbf63ea9173b2fbdadd801dc910feff8d80c274b35c5cd"
+changelog = "Crossbow firework rockets never hurt the player who shot them (they still hurt everyone else in the blast) and load from anywhere in the inventory, as arrows do, so a crossbow in the off hand needs no rocket in the main hand. Enchanting costs the full level it asks for: a level 30 enchantment takes 30 levels. Shields block 50% of a hit's damage. The content mod is unchanged."
+
+[[versions]]
+version = "0.13.0"
+published = "2026-11-17"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.13.0.hnmod"
+sha256 = "160611c722d97d5d4ce7331a601156d6b3ffbbd163bbb119b3b7db8571616e9a"
+changelog = "Leaf litter, wildflowers and pink petals already in a world stay (they only stop generating). Crafting recipes: four leaf litter from any leaves, four wildflowers from a dandelion and an oxeye daisy, four pink petals from a pink tulip and cherry leaves, two kelp from seagrass and bone meal. The content mod is unchanged."
+
+[[versions]]
+version = "0.12.1"
+published = "2026-11-17"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.12.1.hnmod"
+sha256 = "b647722045b996ab1ada733e7a6c59566bd4d9b30ae83cece55c82eb08c31888"
+changelog = "Fixes worlds crashing when made or opened (\"feature order cycle found\") alongside mods that add ocean features, such as Wild Caves: kelp in warm and frozen oceans now goes just after the seagrass, not at the end. The content mod is unchanged."
+
+[[versions]]
+version = "0.12.0"
+published = "2026-11-16"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.12.0.hnmod"
+sha256 = "9fa2f5f4b09587599dce8c82b247f2988bd1fbe1f6c56edff5885c7c45560fd8"
+changelog = "Powder snow never sinks you (even landing from high up), slows you as soul sand does, and after 15 seconds standing on it freezes you and deals its damage. The content mod is unchanged."
+
+[[versions]]
+version = "0.11.0"
+published = "2026-11-15"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.11.0.hnmod"
+sha256 = "24e9741cbcb7554b79ee82150c23238dc9c22c5872ffeb9075d4321004e11c17"
+changelog = "Kelp only in warm, lukewarm and frozen oceans (deep ones too): none in ordinary or cold oceans. Only newly generated ocean changes. The content mod is unchanged."
+
+[[versions]]
+version = "0.10.0"
+published = "2026-11-15"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.10.0.hnmod"
+sha256 = "fa352599381b17cc1fc5a0056262f24015935fa5ce8fb470849afc8a99960b74"
+changelog = "Animals make their classic sounds (no sound variants; babies sound as they used to). Every wolf is the original pale one, drawn so even on a server without the mod. Enchanting costs half the level it asks for: a level 30 enchantment takes 15 levels (never less than vanilla's 1 to 3). The content mod is unchanged."
+
+[[versions]]
+version = "0.9.0"
+published = "2026-11-15"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.9.0.hnmod"
+sha256 = "bd1285e356385c451c30ea5689ce391715e783aa679ec16f78f01abe2dcee192"
+changelog = "Netherite in an anvil: a diamond tool, weapon or armour piece and a netherite ingot make its netherite kind (enchantments kept, 1 level), no smithing template. On a server, babies now show their real variant looks for every player, sent from the server (the server needs this version too). The content mod is unchanged."
+
+[[versions]]
+version = "0.8.0"
+published = "2026-11-15"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.8.0.hnmod"
+sha256 = "6aa46d6d4cb8392d0d3537e246681d972a88ec88674cd9a7cf3e8f6d5c6c8954"
+changelog = "Deepslate digs only 15% slower than stone instead of twice as slow (cobbled deepslate against cobblestone, deepslate ores against the stone ores, polished deepslate, bricks and tiles against stone bricks). The content mod is unchanged."
+
+[[versions]]
+version = "0.7.0"
+published = "2026-11-15"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.7.0.hnmod"
+sha256 = "eeb22e00c6b74d938855372009ccc435a8cd66e3ceb73f9f3d8b55ae964429ec"
+changelog = "No leaf litter, wildflowers or pink petals on the ground: none in new terrain, and those already in a world gone as each chunk loads (once per chunk, so ones you place later stay). They are smelted instead: leaf litter from leaves, wildflowers from a flower, pink petals from a pink tulip. The content mod is unchanged."
+
+[[versions]]
+version = "0.6.0"
+published = "2026-11-14"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.6.0.hnmod"
+sha256 = "503e3a8f5d6944c670c2157af4e42b4e71c6499378dc3719865f1b6d07006fbb"
+changelog = "No new looks for old mobs (wolves only the original wolf, cows, pigs and chickens only temperate, checked every two seconds); walk on powder snow; no sculk patches or sculk veins in new terrain, with sculk, its blocks and a bottle o' enchanting (from mob heads) crafted instead; right-click a grown crop to harvest and replant it. The content mod is unchanged."
+
+[[versions]]
+version = "0.4.0"
+published = "2026-11-13"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.4.0.hnmod"
+sha256 = "b6131703b1dafc3731d8bf4e749640db38b10a46360685865bf5b7a15762e6cc"
+changelog = "The Key Binds screen's search finds a binding by its key as well as its name (Controlling's search by key, written anew)."
+
+[[versions]]
+version = "0.3.0"
+published = "2026-11-13"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.3.0.hnmod"
+sha256 = "b6165c8e5b7dee66216e13167ae88c2c673601091de349d8c1287406e3248ef5"
+changelog = "Fishing as it was: treasure anywhere again (no open-water rule), and tropical fish 7 times in 100 instead of 2."
+
+[[versions]]
+version = "0.2.0"
+published = "2026-11-13"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.2.0.hnmod"
+sha256 = "c76b2375472128460ee89fbae454094534b239a38a0213fe7da96735527addf2"
+changelog = "Every baby the redesign changed is drawn the old way: villagers, zombies and their kin, piglins, hoglins, farm animals, wolves, cats, rabbits, horses and squid, with the grown model, textures and overlays at the old sizes."
+
+[[versions]]
+version = "0.1.0"
+published = "2026-11-13"
+game = "26.3"
+file = "misogynist_unexpansion_native-0.1.0.hnmod"
+sha256 = "d98fa18ab02b632a27d49df4f59f2045b8340ead2584608457529e9b2326e4d7"
+changelog = "First release."

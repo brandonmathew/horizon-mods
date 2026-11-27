@@ -1,0 +1,29 @@
+# Zoom
+
+Horizon's official Zoom: hold a key (Z by default) to zoom in, and turn the mouse wheel while you hold it to zoom
+further in or out (1.25x to 10x). The hotbar stays put while you zoom.
+
+## Install
+
+The fork distribution installs Zoom with the other native SDK mods. The Horizon launcher builds it for your platform.
+
+## Settings
+
+- **Key:** Options > Controls, under Zoom. Kept as `key.zoom.zoom:…` in `horizon-mods.txt`.
+- **Options > Mods > Zoom > Config:** starting zoom (2x to 10x, default 4x), smooth zoom (eased like the spyglass,
+  on), slower turning while zoomed (on). Kept in `horizon-mods/.horizon-mod-data/zoom/` (`level`, `smooth`,
+  `sensitivity`), the same files earlier versions used.
+
+## Build
+
+With [`cargo horizon-mod`](https://github.com/horizon-rust/horizon/tree/main/docs/modding):
+
+```sh
+cargo test                       # the zoom logic
+cargo horizon-mod build         # target/horizon-mod/zoom.hmod
+cargo horizon-mod check
+```
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).

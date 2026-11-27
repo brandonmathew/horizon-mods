@@ -1,0 +1,92 @@
+[
+  {
+    "kind": "content",
+    "url": "https://github.com/AdLf0208/bibliocraft_legacy/releases/download/bibliocraft-0.2.0/bibliocraft.hmod",
+    "sha256": "48544f9e8306b7ffa4c2934e0f6c46756aaf40eb29540d9dc2f99e9fae33105e"
+  },
+  {
+    "kind": "content",
+    "url": "https://github.com/AdLf0208/yungs_better_desert_temples/releases/download/betterdeserttemples-0.2.0/betterdeserttemples.hmod",
+    "sha256": "7cdc7c265425a404c06014a6a495a32854e10acfb1d58b49615ac541b5c4dd31"
+  },
+  {
+    "kind": "content",
+    "url": "https://github.com/AdLf0208/yungs_better_jungle_temples/releases/download/betterjungletemples-0.2.0/betterjungletemples.hmod",
+    "sha256": "74394afa0ebd90f1b24d017ec427dfd744fc8c23da83b33ea3f5c283e9729615"
+  },
+  {
+    "kind": "content",
+    "url": "https://github.com/AdLf0208/yungs_better_witch_huts/releases/download/betterwitchhuts-0.2.0/betterwitchhuts.hmod",
+    "sha256": "a3e8391ddc8ccc87a122256e0b10e86751e396dca8829783a16858bc9fda9a87"
+  },
+  {
+    "kind": "content",
+    "url": "https://github.com/AdLf0208/yungs_better_end_island/releases/download/betterendisland-0.2.0/betterendisland.hmod",
+    "sha256": "93c7105f41889c4a392ea9ec0b035a484e46cb5fa3f736c7409f21cba315cdcf"
+  },
+  {
+    "kind": "content",
+    "url": "https://github.com/AdLf0208/yungs_extras/releases/download/yungsextras-0.2.0/yungsextras.hmod",
+    "sha256": "28da290a7bff9efe572e46dc89394b8f178f027842f29a0f29ebdc9160f83b5f"
+  },
+  {
+    "kind": "content",
+    "url": "https://github.com/AdLf0208/mvs_moogs_voyager_structures/releases/download/mvs-0.1.0/mvs.hmod",
+    "sha256": "e7cbcdadbac06c67909b5f83214a2e9fa214ead78ab76eec4d17803d4b95c0dc"
+  },
+  {
+    "kind": "content",
+    "url": "https://github.com/mxpbxb/alice-dolls-restringed/releases/download/v0.43.0/alice_dolls-0.16.0.hmod",
+    "sha256": "19aa6f4927fd5c496332c49727fb2d22516e96e28e11f720a539531ba6526771"
+  },
+  {
+    "kind": "native",
+    "url": "https://github.com/mxpbxb/alice-dolls-restringed/releases/download/v0.42.4/alice_dolls_native-0.42.4.hnmod",
+    "sha256": "5e76b3b73566b74ba5a3cd53eecf89126e2bc7830822d36b92f9fc6f2b95a950"
+  },
+  {
+    "kind": "content",
+    "url": "https://github.com/mxpbxb/block-variety/releases/download/assets-0.5.1/block_variety-0.5.1.hmod",
+    "sha256": "b3e72919262b67ced9b1f7f92dcb3dbf8245bbd2965735a182c579393d7498c9"
+  },
+  {
+    "kind": "native",
+    "url": "https://github.com/mxpbxb/horizon-mods/releases/download/block_variety_native-0.7.0/block_variety_native-0.7.0.hmod",
+    "sha256": "2fe0741ad2964a88200d5e5ddac26c5ea7be5c89494a422c7904e0cb5a55d722"
+  },
+  {
+    "kind": "content",
+    "url": "https://github.com/mxpbxb/horizon-mods/releases/download/structure_addon-0.4.0/structure_addon-0.4.0.hmod",
+    "sha256": "f75ed16e3c6b22a791434164a2102a563d61b5ef329f538c3dcafe8efbf5f6aa"
+  },
+  {
+    "kind": "content",
+    "url": "https://github.com/mxpbxb/touhou-items/releases/download/v0.8.0/thkaguyamod-0.8.0.hmod",
+    "sha256": "3a9fd83ef9c4235ba5f8f1504df130c68a25c15377bec9358970d87bd8f29e80"
+  },
+  {
+    "kind": "native",
+    "url": "https://github.com/mxpbxb/touhou-items/releases/download/v0.7.1/thkaguyamod_native-0.6.1.hnmod",
+    "sha256": "fdcc32187790ca2eeb4b44adb51395a5c0f59f35836172058a8c7bd5b5e25dec"
+  },
+  {
+    "kind": "content",
+    "url": "https://github.com/mxpbxb/yukari-gaps/releases/download/v0.7.0/yukari_gap-0.7.0.hmod",
+    "sha256": "9f255397987318c963312f1b01be30f60353d2a4bf76f4bfe112745627b26a0e"
+  },
+  {
+    "kind": "content",
+    "url": "https://github.com/mxpbxb/horizon-mods/releases/download/misogynist_unexpansion-0.2.2/misogynist_unexpansion-0.2.2.hmod",
+    "sha256": "433fd51b94c166c2e15ba60bd4892bad10a9cf2516f1af06b36bf5c1613b4d24"
+  },
+  {
+    "kind": "native",
+    "url": "https://github.com/eltanschauung/horizon-mods/releases/download/misogynist_unexpansion_native-0.19.1-sdk.2/misogynist_unexpansion_native-0.19.1+sdk.2.hmod",
+    "sha256": "8152e32a38d4a5f47b8d32ae8444e95d345825987cdd7f5a6072479a3ac787c6"
+  },
+  {
+    "kind": "content",
+    "url": "https://github.com/mxpbxb/bop-old-textures/releases/download/v0.2.8/biomesoplenty-0.2.8.hmod",
+    "sha256": "f938eac64ca2eda585c9b86371561a63a7dc42ef457bb84ba3dc2dc300253ff0"
+  }
+]

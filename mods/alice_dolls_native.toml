@@ -1,0 +1,201 @@
+id = "alice_dolls_native"
+kind = "native-mod"
+name = "Alice Dolls Restringed"
+summary = "Alice's dolls that fight, mine, farm, fish, gather and take photos, with love levels and evolutions."
+description = """
+**This mod has two parts, and you need both.** Install this one, the native part, and [Alice Dolls Restringed (assets)](https://playhorizon.dev/mods/alice_dolls), then press Build.
+
+A port of Alice's Dolls (1.7.10-kog3, by iwa_yukinoshita), used with permission, restrung for Horizon:
+
+- **Dolls with jobs:** Shanghai and Goliath fight, Horai mines to ore, Ooedo explodes, Germany fells trees, London finds spawners, Russia and Moscow gather, Marisa and Reimu shoot homing danmaku, Patchouli snipes from far off, Yukari follows you as your portable gap (with Yukari Gaps), Yuuka farms, Wakasagi fishes (with the rod you give her), and Aya takes real photos from her own eyes.
+- **Love:** feed them, and give them point and power items from [Touhou Items](https://playhorizon.dev/mods/thkaguyamod_native), and they level up, stronger and faster at their work each level. Their name tag shows their level and how far to the next.
+- **Evolutions** every three levels: Shanghai to Goliath to Netherite Goliath, Horai to Diamond and Netherite Horai, Russia to Moscow.
+- They eat food to heal, store experience for you to bottle, take the heads of the mobs they kill, and stand up for each other.
+
+Pick a doll up like a shulker box: its item keeps its inventory, love and experience.
+
+Native source mod: it runs with your account's permissions, and is pinned to one Horizon revision. Some art is Touhou Little Maid's (TartaricAcid and others, CC BY-NC-SA 4.0). Touhou Project by ZUN: a non-commercial fan work. No Minecraft code or assets are included."""
+authors = ["iwa_yukinoshita (Alice's Dolls)", "TartaricAcid and others (Touhou Little Maid art)", "mxpbxb (Horizon port)"]
+owners = ["mxpbxb"]
+owner_ids = [73505523]
+license = "All Rights Reserved"
+source = "https://github.com/mxpbxb/alice-dolls-restringed"
+icon = "icons/alice_dolls_native.png"
+categories = ["adventure", "mobs"]
+tags = ["touhou", "dolls", "companions", "automation"]
+
+[[versions]]
+version = "0.43.4"
+published = "2026-11-27"
+game = "26.3"
+file = "alice_dolls_native-0.43.4.hmod"
+sha256 = "073b681b3dfe13e32be8389ad3d57e6892cbd70aefb52710224dc105ebed5557"
+changelog = "Joins servers still on 0.43.2 again: 0.43.3 was refused by them (incompatible payload alice_dolls_native:big_click). Moscow's big stacks need the server on 0.43.4 too; on an older server her slots work as before. Needs the assets 0.16.0."
+
+[[versions]]
+version = "0.43.3"
+published = "2026-11-25"
+game = "26.3"
+file = "alice_dolls_native-0.43.3.hmod"
+sha256 = "21df61b26e40624e251e90f74261261e2f5eb7bfb82aab0d5b4842851d83f92b"
+changelog = "Aya walks again while she flies: she follows paths at her walking speed, floating a little under a block up. Moscow's slots hold more than 64, up to her stack size: clicks on her slots and shift-clicks from the inventory go past the game's stack cap, a click takes out at most a stack, and slots past a stack show their real count. Needs the assets 0.16.0."
+
+[[versions]]
+version = "0.43.2"
+published = "2026-11-24"
+game = "26.3"
+file = "alice_dolls_native-0.43.2.hmod"
+sha256 = "73302ed08b7489547a95473c2780a7bffb32905871f622bd6c85433edb10f2a7"
+changelog = "Doll inventories work again. Scrolling a long inventory moves the rows in place instead of closing and reopening the screen, so nothing on the cursor is dropped. Clicks the game can't route to a doll's storage (dragging across slots, double-click gathering, the middle button, the hotbar, offhand and drop keys) are blocked on doll screens: they used to land in the screen's copy of the slots and the items were lost. Moscow has an ender chest tab in her bauble grid that opens her owner's ender chest. Aya flies, floating about a block above the ground. Patchouli takes twice as long between orbs while patrolling, following or riding. Needs the assets 0.16.0."
+
+[[versions]]
+version = "0.43.1"
+published = "2026-11-24"
+game = "26.3"
+file = "alice_dolls_native-0.43.1.hmod"
+sha256 = "d3a4fa1b0659cb2cb6c5b8ba149fbbd4d0f405ef93c6ff6e0dd015442ad514cb"
+changelog = "Doll inventories open again. A doll is a data-defined mob, and the game finds an entity's inventory by its type among the built-in ones only, so a doll's never was and its screen closed at once; each doll screen is now backed by an invisible marker armour stand at the doll, standing in for it, removed when the screen closes. Goliaths are found again for items used at their body. Needs the assets 0.16.0."
+
+[[versions]]
+version = "0.43.0"
+published = "2026-11-24"
+game = "26.3"
+file = "alice_dolls_native-0.43.0.hmod"
+sha256 = "d9f4086d72c132c60c9d5187f2ffc7bb14ad7ffbbf77ca8b2f7f93abc3e22753"
+changelog = "Dolls are their own mob, alice_dolls:doll, not chickens. Far from you, a doll was taken for a plain chicken: Patchouli shot those, and anything that hunts chickens went for them. Now no doll shoots another, known or not, and nothing that hunts or herds chickens touches one. They keep the slow fall and take no fall damage; a right-click never tames or sits their body, and a dead doll leaves nothing of it. Dolls placed before 0.43 become doll mobs where they stand, with their owner, items, love and mode, the first time they tick. The SDK package of 0.42.4 with 0.42.5 to 0.42.7 ported to it. Needs the assets 0.16.0."
+
+[[versions]]
+version = "0.42.7"
+published = "2026-11-20"
+game = "26.3"
+file = "alice_dolls_native-0.42.7.hnmod"
+sha256 = "3259f527d9c9e25549575881ac82eeaf38478f9004f34402ebbd46cf2029bf60"
+changelog = "Diamond and Netherite Horai quarries now void Structure Add-on's rocks and their cobble like stone, unless keep-rock is on. Its bricks and lignite (which gives coal) still drop. Needs the assets 0.15.1."
+
+[[versions]]
+version = "0.42.6"
+published = "2026-11-20"
+game = "26.3"
+file = "alice_dolls_native-0.42.6.hnmod"
+sha256 = "ac5ad2b6e1cbc0f048201e1ef1baf8dd62580b797ba97c8bcd766312e5a42aba"
+changelog = "Patchouli's attacks no longer hurt dolls. A doll can be taken off the doll bell with a shift-click on it, for one that died or was lost; one that is still about comes back on the bell by itself. Needs the assets 0.15.1."
+
+[[versions]]
+version = "0.42.5"
+published = "2026-11-20"
+game = "26.3"
+file = "alice_dolls_native-0.42.5.hnmod"
+sha256 = "d0fb686d5bb2435f76fdf87a9f306bdd63f3d7a3098107a60ec3ac76d108bfd2"
+changelog = "Dolls no longer attack any player's dolls, tamed or owned animals, or mounts such as Magic Brooms brooms. A doll that dies, whatever killed it (another doll included), now always gives its item and everything it carried to its owner, or drops them where it fell, and leaves the doll bell. And each doll now saves its own id, so a doll loaded again is listed once in the bell and counted once towards the limits even where its entity's UUID can't be relied on. Needs the assets 0.15.1."
+
+[[versions]]
+version = "0.42.4"
+published = "2026-11-20"
+game = "26.3"
+file = "alice_dolls_native-0.42.4.hnmod"
+sha256 = "5e76b3b73566b74ba5a3cd53eecf89126e2bc7830822d36b92f9fc6f2b95a950"
+changelog = "Fixes the same doll being listed more than once in the doll bell and counted more than once towards the doll limits, which refused a doll you had only one of out: a doll whose chunk or level is loaded again comes back under a new entity id, and the entry under its old id now goes. Needs the assets 0.15.1."
+
+[[versions]]
+version = "0.42.3"
+published = "2026-11-20"
+game = "26.3"
+file = "alice_dolls_native-0.42.3.hnmod"
+sha256 = "d26eb138ce7e06f8d0205076cf954297155e70eb0e330f230148b38a52b3e552"
+changelog = "Fixes a doll losing the page of its inventory that a screen showed: those rows are the doll's again as the screen closes, and are saved at once. Needs the assets 0.15.1."
+
+[[versions]]
+version = "0.42.2"
+published = "2026-11-20"
+game = "26.3"
+file = "alice_dolls_native-0.42.2.hnmod"
+sha256 = "e66e5e35a2f025eb1f1736256a8cdf4b51d6d9f90600e8f2fb3bedc394b750fb"
+changelog = "Fixes dolls losing items: a doll picking up a dropped item no longer throws away what it took in since its last save, a doll saves its inventory every tick it changes, a dying doll drops what it really carried, a doll picked up with a full inventory drops at your feet instead of vanishing with all it held, and a doll screen that can't reopen after a scroll closes. Needs the assets 0.15.1."
+
+[[versions]]
+version = "0.42.1"
+published = "2026-11-20"
+game = "26.3"
+file = "alice_dolls_native-0.42.1.hnmod"
+sha256 = "7a015e07f714badb34e41a24fd3e200c8f28496f2e50a99e76d20e805964adc3"
+changelog = "Fixed on dedicated servers, where one level is in place at a time: doll shots, beams and swings show again, the doll bell lists and brings your dolls again, and scrolling or opening doll inventories, Alice panel orders, inventory changes and love from work are no longer lost. Needs the assets 0.15.1."
+
+[[versions]]
+version = "0.42.0"
+published = "2026-11-20"
+game = "26.3"
+file = "alice_dolls_native-0.42.0.hnmod"
+sha256 = "13ebde3105a303a550c3521b3fce6c456c2a229d20c3b169fab1df26d2c30ade"
+changelog = "Dolls at work go and get experience orbs within 16 blocks when they have no dropped item to fetch."
+
+[[versions]]
+version = "0.41.0"
+published = "2026-11-20"
+game = "26.3"
+file = "alice_dolls_native-0.41.0.hnmod"
+sha256 = "086d1a7cfdbc27631c7db5f6c19fe9dd27687db81971f29f5081366f4db63d74"
+changelog = "Moscow gains a slot and two more to a stack for each level after she evolves (54 slots of 128 to start, up to 64 slots). Stacks over 99 keep their own counts when a doll is saved or picked up; before, the extra went to the first stack of that item."
+
+[[versions]]
+version = "0.40.0"
+published = "2026-11-20"
+game = "26.3"
+file = "alice_dolls_native-0.40.0.hnmod"
+sha256 = "26779bdaa2213d88cf73a630d2178ba261c8e9acb8deed21a6f97d9cee4e2b2a"
+changelog = "Each player can have one Horai out at a time (in any of its three forms), and two each of Patchouli, Reimu, Marisa, Yuuka and Wakasagi. Placing one more says so on the action bar."
+
+[[versions]]
+version = "0.39.1"
+published = "2026-11-20"
+game = "26.3"
+file = "alice_dolls_native-0.39.1.hnmod"
+sha256 = "791262fd1af0730e6984b3ff9ad74eeb1ba96550ed31a5efbdbc0bea619b96d6"
+changelog = "Sneak-click Marisa, Reimu, Patchouli, Yukari, Yuuka or Wakasagi with a bomb (Arcadian Dream's or Touhou Items') and she takes it and drops a limited spell card of her character's from Touhou Items 0.7.0, good for 16 casts."
+
+[[versions]]
+version = "0.38.0"
+published = "2026-11-19"
+game = "26.3"
+file = "alice_dolls_native-0.38.0.hnmod"
+sha256 = "e888b439b47e849fa82c0deca1a0c414e7bb643ae6ab707b65921893e5971c69"
+changelog = "When a giga quarry is done, or ended by another order, the Horai leaves a line of ladders down the pit's wall from the corner where she began. Dolls never drown. The Drown Protect Bauble is gone (assets 0.15.0), as no doll needs it."
+
+[[versions]]
+version = "0.37.0"
+published = "2026-11-19"
+game = "26.3"
+file = "alice_dolls_native-0.37.0.hnmod"
+sha256 = "ef8a4ba2ed13bf615633807e280f319d4314cbea6b96921369615e5b18715880"
+changelog = "Alice's panel can put the ticked dolls in your inventory as their items, with all they carry; a doll that doesn't fit is called to you instead, so nothing is dropped. Alice patrols from the moment she is placed. A Diamond Horai that evolves into a Netherite Horai now quarries, and an evolved Netherite Goliath hits as hard as one. Russia and Moscow keep the Point items they carry. Assets unchanged (0.14.1)."
+
+[[versions]]
+version = "0.36.0"
+published = "2026-11-19"
+game = "26.3"
+file = "alice_dolls_native-0.36.0.hnmod"
+sha256 = "114003e0280dba95644d92d34c8f7a2ed02a664ef9d6647091e952ae4ca8d39e"
+changelog = "Alice's panel: right-click your Alice empty-handed to see all your other dolls, wherever they are (what each is doing, its love level, how far off), and set them to Standby, Patrol, Follow or Rideon, turn their work AI on or off, ring them back, open one's inventory from afar, or send their items to another doll. Needs the assets 0.14.1."
+
+[[versions]]
+version = "0.35.8"
+published = "2026-11-19"
+game = "26.3"
+file = "alice_dolls_native-0.35.8.hnmod"
+sha256 = "33f920c2896a8bd8e2bc6be147b01dd04297ca8f1a1e42978ddce577e9bffeb5"
+changelog = "Dolls eat rotten flesh. A Netherite Horai earns a whole love level for each giga quarry she finishes, and 10 love for each diamond she digs out of a quarry. Needs the assets 0.14.1."
+
+[[versions]]
+version = "0.35.6"
+published = "2026-11-19"
+game = "26.3"
+file = "alice_dolls_native-0.35.6.hnmod"
+sha256 = "ad4f19533adf63b299c632fc2234710179e43773e65f63eeef08b267d6342b47"
+changelog = "Yukari is a quarter taller, and leaves mobs and dropped items alone. Patchouli walks slower and, riding on your head, slows you; her side hair turns with her head. Each Aya riding you adds two levels of Speed: two Ayas, Speed IV. Needs the assets 0.14.1."
+
+[[versions]]
+version = "0.35.2"
+published = "2026-11-18"
+game = "26.3"
+file = "alice_dolls_native-0.35.2.hnmod"
+sha256 = "2bd9362e8a0cddfd8be346fce97c9ec869e09421e0db3b77adb1adbeff1f5fd2"
+changelog = "New dolls: Patchouli, a sniper with one slow, heavy orb at mobs up to 64 blocks off; Yukari, who follows you and fights; and Alice. Dolls fight back at whatever hurts them or you, first at what is attacking them, and go for iron golems that turn on you. A badly hurt doll is defended by the dolls near it and, with you away, carried off by one. A Goliath under half its health hits twice as hard. Russia and Moscow move twice as fast, fetch what is dropped round the doll they follow, and take what your dolls nearby carry. Wakasagi hooks enemies towards her. A Max Doll Point is worth four, and dolls take the points they carry. Dolls keep their first stack of food. The giga quarry starts with a golden pickaxe; a Netherite Horai earns love by the quarry. Yuuka re-tills trampled farmland. Multiplayer: every player sees the dolls' shots, swings and love; dolls obey only the player who placed them. The Gap bauble is gone."

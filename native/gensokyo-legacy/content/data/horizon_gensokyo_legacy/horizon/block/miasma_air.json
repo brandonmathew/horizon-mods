@@ -1,0 +1,25 @@
+{
+  "template": "minecraft:air",
+  "item": false,
+  "properties": {
+    "random_ticks": true
+  },
+  "state_properties": {
+    "intensity": {
+      "type": "enum",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    }
+  },
+  "default_state": {
+    "intensity": "8"
+  }
+}
