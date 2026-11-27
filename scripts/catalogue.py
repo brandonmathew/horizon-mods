@@ -36,7 +36,7 @@ TRANSFERS = ".github/owner-transfers.txt"
 ID = re.compile(r"[a-z0-9_]{1,64}")
 LOGIN = re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})")
 REGULAR = ("100644", "100755")
-RELEASES = "https://github.com/horizon-rust/horizon-mods/releases/download/"
+RELEASES = "https://github.com/brandonmathew/horizon-mods/releases/download/"
 
 
 def git(repo, *args):

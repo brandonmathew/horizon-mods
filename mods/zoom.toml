@@ -14,13 +14,13 @@ It hears its own key and the mouse wheel while you hold it, and zooms the camera
 
 Now a WebAssembly mod (3.0.0): install it on the launcher's Mods page, with nothing to build. Your settings and
 key carry over from earlier versions. Its source is
-[horizon-mods/native/zoom](https://github.com/horizon-rust/horizon-mods/tree/main/native/zoom).
+[horizon-mods/native/zoom](https://github.com/brandonmathew/horizon-mods/tree/main/native/zoom).
 """
 authors = ["Horizon"]
 owners = ["ludovic111"]
 owner_ids = [136255825]
 license = "MIT"
-source = "https://github.com/horizon-rust/horizon-mods/tree/main/native/zoom"
+source = "https://github.com/brandonmathew/horizon-mods/tree/main/native/zoom"
 icon = "icons/zoom.png"
 categories = ["utility"]
 tags = ["zoom", "camera", "spyglass"]

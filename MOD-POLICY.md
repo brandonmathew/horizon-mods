@@ -1,6 +1,6 @@
 # Mod policy
 
-This registry lists mods, modpacks and packs for [Horizon](https://github.com/horizon-rust/horizon). This page says
+This registry lists mods, modpacks and packs for [Horizon](https://github.com/brandonmathew/starling). This page says
 who makes them, who is responsible for them, and how to have one removed. By submitting to the registry you accept it.
 
 ## Who makes the mods

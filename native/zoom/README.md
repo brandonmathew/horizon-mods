@@ -16,7 +16,7 @@ The fork distribution installs Zoom with the other native SDK mods. The Horizon 
 
 ## Build
 
-With [`cargo horizon-mod`](https://github.com/horizon-rust/horizon/tree/main/docs/modding):
+With [`cargo horizon-mod`](https://github.com/brandonmathew/starling/tree/main/docs/modding):
 
 ```sh
 cargo test                       # the zoom logic

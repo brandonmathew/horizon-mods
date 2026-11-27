@@ -20,7 +20,7 @@
 <details>
 <summary><b>All features in detail · Все возможности подробно</b></summary>
 
-An original native mod (`.hmod`) on Horizon's mod API for [Horizon](https://github.com/horizon-rust/horizon), the Rust
+An original native mod (`.hmod`) on Horizon's mod API for [Horizon](https://github.com/brandonmathew/starling), the Rust
 rewrite of Minecraft: Java Edition 26.3: torches, lanterns and other glowing things light up the world as they move.
 
 ### Better than the built-in lights

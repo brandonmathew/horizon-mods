@@ -31,7 +31,7 @@ pub const CREDITS: &[&str] = &[
     "Horizonmatica is a Horizon re-creation of Litematica. All credit for the idea and design goes to:",
     "  Litematica by masa (maruohon), github.com/maruohon/litematica, maintained by Sakura-Ryoko (github.com/sakura-ryoko/litematica)",
     "  Litematica Printer by aleksilassila, github.com/aleksilassila/litematica-printer (maintained by Sakura-Ryoko)",
-    "  Horizon by the horizon-rust team, github.com/horizon-rust/horizon",
+    "  Horizon by the horizon-rust team, github.com/brandonmathew/starling",
     "  File formats: Litematica (.litematic), Sponge/WorldEdit (.schem), MCEdit (.schematic), Mojang (structure .nbt)",
     "No code was copied from Litematica or the printer; it is not made or endorsed by their authors.",
 ];

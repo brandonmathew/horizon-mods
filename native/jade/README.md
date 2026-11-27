@@ -1,7 +1,7 @@
 # Jade for Horizon
 
 An unofficial port of [Jade](https://github.com/Snownee/Jade) 26.3.5 by Snownee to
-[Horizon](https://github.com/horizon-rust/horizon): the look-at overlay for blocks and entities, its providers, its
+[Horizon](https://github.com/brandonmathew/starling): the look-at overlay for blocks and entities, its providers, its
 settings under Options > Mods, and its keys.
 
 ## What differs from Jade
@@ -27,7 +27,7 @@ for the Horizon commit named below and needs no other mod.
 
 ## Build
 
-This is a [Horizon](https://github.com/horizon-rust/horizon) native mod bundle: Rust mixins compiled into the game.
+This is a [Horizon](https://github.com/brandonmathew/starling) native mod bundle: Rust mixins compiled into the game.
 It was last tested on Horizon commit `6560641` (Minecraft 26.3, native hooks API 411), with AE2, JEI, Elevator, Iron Furnaces and Zoom.
 It also builds on Horizon commit `fdc87ae` (Nightly 2026-11-08), together with AE2, JEI, Elevator, Iron Furnaces, Hostile Neural
 Networks, Tinkers' Construct, Ender IO, Powah and Apothic Spawners (`native-fdc87ae-83d10460ef68`, all ten with none left out).

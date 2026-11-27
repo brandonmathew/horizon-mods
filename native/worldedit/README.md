@@ -1,7 +1,7 @@
 # WorldEdit for Horizon, native
 
-The WorldEdit editor as a **native mod** for [Horizon](https://github.com/horizon-rust/horizon): a
-[horizon-mixins](https://github.com/horizon-rust/horizon-mixins) bundle that is compiled into the game binary
+The WorldEdit editor as a **native mod** for [Horizon](https://github.com/brandonmathew/starling): a
+[horizon-mixins](https://github.com/brandonmathew/horizon-mixins) bundle that is compiled into the game binary
 instead of running as a sandboxed WebAssembly mod. It edits the world the game owns directly — a fill writes
 blocks through the game's own `set_block`, with no command, no packet, no block log and no command-length
 limit — and it works in single player (server thread or in-frame), on a LAN host and on a guest of one.
@@ -87,7 +87,7 @@ Native mods are native code with the player's rights: the launcher asks you to t
 ## Build it into your own Horizon tree
 
 ```sh
-git clone https://github.com/horizon-rust/horizon-mixins
+git clone https://github.com/brandonmathew/horizon-mixins
 cargo build --manifest-path horizon-mixins/Cargo.toml
 horizon-mixins/target/debug/horizon-mixins plan \
   --workspace ~/horizon --mods "$PWD/mixins/worldedit" --out plan.json

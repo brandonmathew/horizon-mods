@@ -15,7 +15,7 @@ if [[ ! "$rev" =~ ^[0-9a-f]{40}$ ]]; then
   echo "::error::$pin must hold one exact 40-character lowercase commit"
   exit 1
 fi
-repo="${GH_REPO:-horizon-rust/horizon-mods}"
+repo="${GH_REPO:-brandonmathew/horizon-mods}"
 name="cargo-horizon-mod-$rev"
 mode="${1:-}"
 if [ "$mode" != --from-source ]; then
@@ -38,4 +38,4 @@ if [ "$mode" != --from-source ]; then
   fi
   echo "no attested build of $rev from checker.yml: building it from source"
 fi
-cargo install --locked --force --git https://github.com/horizon-rust/horizon --rev "$rev" cargo-horizon-mod
+cargo install --locked --force --git https://github.com/brandonmathew/starling --rev "$rev" cargo-horizon-mod

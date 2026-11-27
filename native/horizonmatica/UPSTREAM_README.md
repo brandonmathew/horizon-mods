@@ -2,7 +2,7 @@
 
 # Horizonmatica
 
-A native mod for [Horizon](https://github.com/horizon-rust/horizon) (Minecraft Java Edition 26.3, rewritten in Rust):
+A native mod for [Horizon](https://github.com/brandonmathew/starling) (Minecraft Java Edition 26.3, rewritten in Rust):
 show schematics as ghost blocks, check your build against them, get a material list, and let a **printer**
 (auto-build) place the missing blocks. Horizonmatica is a re-creation of **Litematica** for Horizon.
 
@@ -17,7 +17,7 @@ show schematics as ghost blocks, check your build against them, get a material l
 > - **[Litematica Printer](https://github.com/aleksilassila/litematica-printer)** by **aleksilassila**
 >   (Aleksi Lassila), maintained by Sakura-Ryoko. The printer follows its approach: the look is sent to the server
 >   only with the click, the camera never moves.
-> - **[Horizon](https://github.com/horizon-rust/horizon)** by the horizon-rust team: the game, the mod hooks, the
+> - **[Horizon](https://github.com/brandonmathew/starling)** by the horizon-rust team: the game, the mod hooks, the
 >   placement logic and the data fixer Horizonmatica uses. The table that maps old `.schematic` block ids
 >   (`core/src/legacy_blocks.rs`) comes from Horizon's `block_state_data.txt`, which is generated from vanilla's
 >   `BlockStateData` (Horizon is MIT licensed).

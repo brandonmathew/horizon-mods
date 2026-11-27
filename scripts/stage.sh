@@ -9,14 +9,14 @@
 #          https://github.com/<owner>/<repo>/releases/download/<tag>/<file>
 #
 # Run it from a checkout of main you trust, signed in to `gh` as a maintainer (GH_REPO, else
-# horizon-rust/horizon-mods). <head sha> is the head you reviewed; <base sha> is where it leaves
+# brandonmathew/horizon-mods). <head sha> is the head you reviewed; <base sha> is where it leaves
 # main, `git merge-base origin/main <head sha>`. The pull request is fetched as data: its
 # mods/<id>.toml files are read at both commits as TOML (regular files only), never run, and its
 # diff isn't read. The file is staged only when a [[versions]] record that is new in head names
 # its file name and SHA-256. It is downloaded from GitHub (64 MiB at most), never opened or run.
 # Needs git and python3 3.11+.
 set -euo pipefail
-repo="${GH_REPO:-horizon-rust/horizon-mods}"
+repo="${GH_REPO:-brandonmathew/horizon-mods}"
 pr="${1:-}" base="${2:-}" head="${3:-}" url="${4:-}"
 if [[ $# -ne 4 || ! "$pr" =~ ^[0-9]+$ || ! "$base" =~ ^[0-9a-f]{40}$ || ! "$head" =~ ^[0-9a-f]{40}$ ]] \
   || [[ ! "$url" =~ ^https://github\.com/[A-Za-z0-9-]+/[A-Za-z0-9._-]+/releases/download/[^/?#[:space:]]+/[^/?#[:space:]]+$ ]]; then

@@ -2,7 +2,7 @@
 
 Fork maintenance: [features and upstream sync checklist for both forks](https://github.com/eltanschauung/horizon/blob/main/FORK_FEATURES.md).
 
-The registry of what is made for [Horizon](https://github.com/horizon-rust/horizon): mods (`.hmod`), modpacks (`.hpack`)
+The registry of what is made for [Horizon](https://github.com/brandonmathew/starling): mods (`.hmod`), modpacks (`.hpack`)
 and resource packs. Every new project and every mod version is reviewed before it is published. Browse them at
 [playhorizon.dev/mods](https://playhorizon.dev/mods) or in the launcher (Mods, then Horizon beside Modrinth).
 
@@ -73,7 +73,7 @@ Accepted kinds include content/wasm mods, native source mods, modpacks of curren
 and shader packs supported by the checker. Before submitting, use the checker for the reviewed engine revision:
 
 ```sh
-cargo install --locked --git https://github.com/horizon-rust/horizon --rev "$(cat .github/horizon-rev)" cargo-horizon-mod
+cargo install --locked --git https://github.com/brandonmathew/starling --rev "$(cat .github/horizon-rev)" cargo-horizon-mod
 cargo horizon-mod check target/horizon-mod/my_mod.hmod
 ```
 
@@ -91,7 +91,7 @@ version.
 
 The checker reads a resource or data pack's `pack.mcmeta` and paths, so other files in it, `.wasm` or Rust sources
 included, are accepted but never loaded (a shader pack holding them is refused). In
-[horizon](https://github.com/horizon-rust/horizon) at `.github/horizon-rev`:
+[horizon](https://github.com/brandonmathew/starling) at `.github/horizon-rev`:
 
 - the kind decides where the launcher installs the file: `resourcepacks/`, `shaderpacks/`, or the zip copied into a
   world's `datapacks/` (`launcher/src/browser/horizon.rs:830-837`, `launcher/src/datapacks.rs:92-106`);
@@ -141,7 +141,7 @@ why.
 | `scripts/` | What the workflows share |
 
 The entry and index format is
-[the registry reference](https://github.com/horizon-rust/horizon/blob/main/docs/modding/src/reference/registry-index.md).
+[the registry reference](https://github.com/brandonmathew/starling/blob/main/docs/modding/src/reference/registry-index.md).
 Checks and publishing use `cargo horizon-mod` from **the exact reviewed 40-character engine commit** in
 `.github/horizon-rev`. Each job reads it from its trusted checkout (a pull request's check from main, never from the
 pull request), so fork pull requests get the same tool. Changing the pin is a reviewed commit to main. A live project leaves the index only by a move listed in
@@ -152,7 +152,7 @@ the new package contract. First land `scripts/catalogue.py` and its unit tests a
 without changing workflows or the catalogue. The cutover PR can then use that trusted base script normally;
 never execute the pull request's copy or bypass required checks to bootstrap the change.
 
-The index: `https://horizon-rust.github.io/horizon-mods/index.json`.
+The index: `https://brandonmathew.github.io/horizon-mods/index.json`.
 
 ## Frozen native-v1 history
 
@@ -160,11 +160,11 @@ The pre-SDK catalogue is preserved byte-for-byte in `archive/native-v1/mods/`, i
 keys, hashes, signatures, source links and mixed `.hmod`/`.hnmod` version histories. All 137 old native projects and Atomic Industry (both published modpack
 versions require old native bundles) are outside the live index. Shader packs that need shader API 0.1 and content
 mods whose manifest predates the SDK are frozen the same way in `archive/api-0.1/mods/`, with their own
-[historical catalogue](https://horizon-rust.github.io/horizon-mods/archive/api-0.1/). This is an explicit clean-break incompatibility, **not completed ports**. No `.hnmod`
+[historical catalogue](https://brandonmathew.github.io/horizon-mods/archive/api-0.1/). This is an explicit clean-break incompatibility, **not completed ports**. No `.hnmod`
 validation/runtime path or transparent legacy fallback remains. Published releases and Git history are not deleted
 or rewritten; cleanup also preserves archived staging copies.
 
-Publishing generates [the historical catalogue](https://horizon-rust.github.io/horizon-mods/archive/native-v1/),
+Publishing generates [the historical catalogue](https://brandonmathew.github.io/horizon-mods/archive/native-v1/),
 with original metadata and direct release links. Its `catalogue.json` is labelled non-installable, not a runtime
 index. Modpack dependencies in the current index must all refer to current packages; a dependent historical pack
 is archived rather than offered with missing dependencies.

@@ -13,13 +13,13 @@ It counts the game's frames and draws on the HUD: nothing else.
 
 Now a WebAssembly mod (3.0.0): install it on the launcher's Mods page, with nothing to build. Your settings carry over
 from earlier versions. Its source is
-[horizon-mods/native/fps-overlay](https://github.com/horizon-rust/horizon-mods/tree/main/native/fps-overlay).
+[horizon-mods/native/fps-overlay](https://github.com/brandonmathew/horizon-mods/tree/main/native/fps-overlay).
 """
 authors = ["Horizon"]
 owners = ["ludovic111"]
 owner_ids = [136255825]
 license = "MIT"
-source = "https://github.com/horizon-rust/horizon-mods/tree/main/native/fps-overlay"
+source = "https://github.com/brandonmathew/horizon-mods/tree/main/native/fps-overlay"
 icon = "icons/fps_overlay.png"
 categories = ["utility"]
 tags = ["fps", "hud", "performance", "frame-time"]

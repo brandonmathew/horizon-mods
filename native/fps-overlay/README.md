@@ -25,7 +25,7 @@ the box is drawn.
 
 ## Build
 
-With [`cargo horizon-mod`](https://github.com/horizon-rust/horizon/tree/main/docs/modding):
+With [`cargo horizon-mod`](https://github.com/brandonmathew/starling/tree/main/docs/modding):
 
 ```sh
 cargo test                       # the counter, the text and the settings

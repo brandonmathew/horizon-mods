@@ -1,6 +1,6 @@
 # WorldEdit, native
 
-The WorldEdit editor as a **native mod**: a [horizon-mixins](https://github.com/horizon-rust/horizon-mixins) bundle that becomes
+The WorldEdit editor as a **native mod**: a [horizon-mixins](https://github.com/brandonmathew/horizon-mixins) bundle that becomes
 part of the game binary instead of running as a sandboxed WebAssembly mod. It is the same command set as
 `mods/official/worldedit` (the `.hmod`), but it runs inside the game that owns the world, so a fill writes
 blocks through `Game::level_set` directly: no command, no packet, no block log, no command-length or
@@ -160,7 +160,7 @@ The bundle is built by `horizon-mixins`, which stages a separate copy of Horizon
 checkout you are in:
 
 ```sh
-git clone https://github.com/horizon-rust/horizon-mixins ../horizon-mixins
+git clone https://github.com/brandonmathew/horizon-mixins ../horizon-mixins
 cargo fetch --locked --manifest-path ../horizon-mixins/Cargo.toml
 # Validate the plan against this Horizon tree (writes nothing into it):
 ../horizon-mixins/target/debug/horizon-mixins plan \

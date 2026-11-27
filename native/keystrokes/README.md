@@ -2,12 +2,12 @@
 
 > [!WARNING]
 > **Legacy.** This is the old `.hnmod` source. Launchers from 0.2.70 on can't load it, and the registry archived it on
-> 2026-11-18. A port to the new mod SDK is tracked in [#1214](https://github.com/horizon-rust/horizon-mods/issues/1214).
+> 2026-11-18. A port to the new mod SDK is tracked in [#1214](https://github.com/brandonmathew/horizon-mods/issues/1214).
 > The install steps below no longer work.
 
 Horizon's official Keystrokes: your movement keys, mouse buttons and space bar in a corner, lit while held, with clicks per second. Its settings page (Options > Mods > Keystrokes > Settings) picks the corner and the clicks per second.
 
-It is a [horizon-mixins](https://github.com/horizon-rust/horizon-mixins) bundle (`mixins/keystrokes/`) that the Horizon
+It is a [horizon-mixins](https://github.com/brandonmathew/horizon-mixins) bundle (`mixins/keystrokes/`) that the Horizon
 launcher builds into the game. It keeps the settings of earlier versions: the same files (`horizon-mods/.horizon-mod-data/keystrokes/corner`, `cps`).
 
 ## Install
@@ -15,7 +15,7 @@ launcher builds into the game. It keeps the settings of earlier versions: the sa
 In the Horizon launcher: Mods → Keystrokes → Install, then **Build** on the same page (once built, switch it
 on or off in the game under Options → Mods). The
 launcher downloads its own Rust and builds the game with your native mods; see Horizon's
-[native mods](https://github.com/horizon-rust/horizon/blob/main/docs/native-mods.md).
+[native mods](https://github.com/brandonmathew/starling/blob/main/docs/native-mods.md).
 
 ## Made on the hook points
 

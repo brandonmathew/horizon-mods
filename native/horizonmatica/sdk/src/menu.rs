@@ -916,7 +916,7 @@ fn tab_credits(w: &World<'_>, ui: &mut Ui<'_>, r: Rect) {
     let people: [(&str, &str, &str); 4] = [
         ("Litematica", "by masa (maruohon), maintained by Sakura-Ryoko", "github.com/maruohon/litematica"),
         ("Litematica Printer", "by aleksilassila, maintained by Sakura-Ryoko", "github.com/aleksilassila/litematica-printer"),
-        ("Horizon", "by the horizon-rust team", "github.com/horizon-rust/horizon"),
+        ("Horizon", "by the horizon-rust team", "github.com/brandonmathew/starling"),
         ("File formats", "Litematica, Sponge/WorldEdit, MCEdit, Mojang", ".litematic .schem .schematic .nbt"),
     ];
     for (what, who, link) in people {

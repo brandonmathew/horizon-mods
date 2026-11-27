@@ -66,5 +66,5 @@ jobs:
           gh release view "checker@$REV" >/dev/null 2>&1 \
             || gh release create "checker@$REV" --target "$GITHUB_SHA" --prerelease --latest=false \
                  --title "Checker ${REV:0:12}" \
-                 --notes "cargo-horizon-mod built by checker.yml at horizon-rust/horizon@$REV, for the registry's own checks. Not a mod."
+                 --notes "cargo-horizon-mod built by checker.yml at brandonmathew/starling@$REV, for the registry's own checks. Not a mod."
           gh release upload --clobber "checker@$REV" "out/cargo-horizon-mod-$REV"

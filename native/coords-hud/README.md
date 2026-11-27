@@ -2,7 +2,7 @@
 
 > [!WARNING]
 > **Legacy.** This is the old `.hnmod` source. Launchers from 0.2.70 on can't load it, and the registry archived it on
-> 2026-11-18. A port to the new mod SDK is tracked in [#1214](https://github.com/horizon-rust/horizon-mods/issues/1214).
+> 2026-11-18. A port to the new mod SDK is tracked in [#1214](https://github.com/brandonmathew/horizon-mods/issues/1214).
 > The install steps below no longer work.
 
 Your block position and the direction you face in a box in the top-left corner of the screen.
@@ -10,7 +10,7 @@ Your block position and the direction you face in a box in the top-left corner o
 - `/where` puts your coordinates and dimension in chat.
 - `/coords` hides or shows the box, and the game keeps your choice (also Options > Mods > Coordinates HUD > Settings).
 
-It is a [horizon-mixins](https://github.com/horizon-rust/horizon-mixins) bundle (`mixins/coords_hud/`) that the Horizon
+It is a [horizon-mixins](https://github.com/brandonmathew/horizon-mixins) bundle (`mixins/coords_hud/`) that the Horizon
 launcher builds into the game. It is a small example mod.
 The time of day line is gone: Horizon's hook points don't give the game's clock yet.
 
@@ -19,7 +19,7 @@ The time of day line is gone: Horizon's hook points don't give the game's clock 
 In the Horizon launcher: Mods → Coordinates HUD → Install, then **Build** on the same page (once built, switch it
 on or off in the game under Options → Mods). The
 launcher downloads its own Rust and builds the game with your native mods; see Horizon's
-[native mods](https://github.com/horizon-rust/horizon/blob/main/docs/native-mods.md).
+[native mods](https://github.com/brandonmathew/starling/blob/main/docs/native-mods.md).
 
 ## Made on the hook points
 

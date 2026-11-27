@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thanks for telling us. A project that uses your work without permission is removed
-        (see [MOD-POLICY.md](https://github.com/horizon-rust/horizon-mods/blob/main/MOD-POLICY.md)).
+        (see [MOD-POLICY.md](https://github.com/brandonmathew/horizon-mods/blob/main/MOD-POLICY.md)).
         This issue is public: to write privately instead, use [lu4ovic.com](https://lu4ovic.com/#contact).
   - type: input
     id: project
