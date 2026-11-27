@@ -11,6 +11,8 @@ authors=["eltanschauung"]
 owners=["eltanschauung"]
 license="MIT"
 source="https://github.com/eltanschauung/horizon-mods/tree/main/native/no-copper"
+categories = ["worldgen", "game-mechanics"]
+icon = "icons/no_copper.png"
 [[versions]]
 version="0.1.0"
 published="2026-11-04"

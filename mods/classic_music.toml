@@ -18,6 +18,8 @@ owners = ["eltanschauung"]
 license = "MIT"
 source = "https://github.com/eltanschauung/horizon-mods/tree/main/native/classic-music"
 
+categories = ["utility"]
+icon = "icons/classic_music.png"
 [[versions]]
 version = "0.1.0"
 published = "2026-11-04"
