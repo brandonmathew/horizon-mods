@@ -1,0 +1,26 @@
+id = "sunset"
+kind = "native-mod"
+name = "Sunset"
+summary = "Sunset client: 160+ combat, movement, render and utility modules, woven into the game."
+description = """
+Sunset is a utility client for Horizon with more than 160 modules: combat assists, movement,
+render and ESP overlays, world tools, Baritone pathfinding and Ore Sim mining prediction.
+
+This build is Sunset 2.1.0 woven for Starling 0.9.1 (game 26.3). It is a native mod: the game
+library itself is rebuilt with Sunset inside, so it only runs on the exact game version it was
+built for. Personal use only under the PolyForm Strict licence.
+"""
+authors = ["PointOfPressure"]
+owners = ["brandonmathew"]
+license = "PolyForm-Strict-1.0.0"
+source = "https://github.com/PointOfPressure/sunset-client"
+
+categories = ["utility"]
+icon = "icons/sunset.png"
+[[versions]]
+version = "2.1.0"
+published = "2026-11-27"
+game = "26.3"
+file = "sunset-2.1.0.hnmod"
+sha256 = "3245537c938b688caf4539cd827c8b805f4bcb27e7a94bbfc3b740b42d7b2228"
+changelog = "Sunset 2.1.0 woven for Starling 0.9.1: first Starling build."
